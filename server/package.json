@@ -1,5 +1,5 @@
 {
-  "name": "@ibm/ibmi-mcp-server",
+  "name": "@iflow-mcp/ibm_ibmi-mcp-server",
   "version": "0.3.0",
   "description": "A production-grade MCP server for IBM i",
   "main": "dist/index.js",
@@ -8,7 +8,7 @@
     "dist"
   ],
   "bin": {
-    "ibmi-mcp-server": "dist/index.js"
+    "iflow-mcp-ibm-ibmi-mcp-server": "dist/index.js"
   },
   "exports": {
     ".": {
